@@ -1,6 +1,6 @@
 # Give a gym badge. The lore says "Gym Leader: <giver>" and "Awarded to <player>".
-#   /function gymbadges:give {badge:"ember", player:"Steve"}
-#   /function gymbadges:give {badge:"ember", player:"@p"}
+#   /function gymbadges:give {badge:"jungle", player:"Steve"}
+#   /function gymbadges:give {badge:"jungle", player:"@p"}
 # "badge" is the loot table name in data/gymbadges/loot_table/badge/
 # Whoever runs this (or the leader using /trigger givebadge) is named as the Gym Leader.
 tag @s[type=player] add gymbadges.giver

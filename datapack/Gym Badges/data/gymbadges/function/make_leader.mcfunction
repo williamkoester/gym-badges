@@ -1,4 +1,4 @@
-# Admin helper:  /function gymbadges:make_leader {player:"Alex", gym:"ember"}
+# Admin helper:  /function gymbadges:make_leader {player:"Alex", gym:"jungle"}
 # Run it again with another gym to make someone the leader of several gyms.
 $tag $(player) add gymleader
 $tag $(player) add gym.$(gym)
